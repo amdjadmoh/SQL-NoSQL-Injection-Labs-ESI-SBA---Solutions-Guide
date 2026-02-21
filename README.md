@@ -59,9 +59,6 @@ http://localhost:5000/?category=' OR 1=1 %23
 - `#` comments out the remaining SQL query, including the `released = 1` check
 - This displays all products, including hidden ones
 
-### Screenshot
-![Lab 01 - SQL Injection showing all products](images/lab01.png)
-
 ---
 
 ## Lab 02: Authentication Bypass
