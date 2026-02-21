@@ -1,11 +1,34 @@
-# SQL & NoSQL Injection Labs - Solutions Report
+# SQL & NoSQL Injection Labs - Solutions Guide
 
-**Student Name:** _________________________  
-**Date:** February 15, 2026
+Welcome! This repository contains comprehensive solutions and walkthroughs for **SQL and NoSQL Injection practical labs** used in **ESI SBA** (École Supérieure d'Informatique - Sidi Bel Abbès) web security courses.
 
----
+## 📚 About
 
-## Table of Contents
+These labs are based on the renowned **PortSwigger Web Security Academy** materials and have been adapted for educational purposes. This guide provides detailed explanations, payloads, and step-by-step solutions to help students understand SQL injection techniques and defense mechanisms.
+
+## ⚠️ Disclaimer
+
+**For Educational Purposes Only**
+
+This repository is intended solely for educational and ethical learning purposes. The techniques demonstrated should only be used in:
+- Authorized lab environments
+- Your own applications with explicit permission
+- Bug bounty programs with proper authorization
+- Controlled educational settings
+
+Unauthorized testing on systems you don't own or have permission to test is illegal and unethical.
+
+## 🎯 Learning Objectives
+
+By working through these labs, you will learn:
+- Basic SQL injection techniques (UNION-based, Boolean-based, Time-based)
+- Authentication bypass methods
+- Database enumeration and information extraction
+- Blind SQL injection techniques
+- NoSQL injection vulnerabilities
+- Defense mechanisms and secure coding practices
+
+## 📖 Table of Contents
 - [Lab 01: Basic OR-based SQL Injection](#lab-01-basic-or-based-sql-injection)
 - [Lab 02: Authentication Bypass](#lab-02-authentication-bypass)
 - [Lab 03: Determining Number of Columns](#lab-03-determining-number-of-columns)
@@ -343,6 +366,65 @@ Cookie: TrackingId=auth_8f93j2k' AND (select SUBSTRING(password,1,1) from users 
 **Result:** Successfully logged in and obtained the flag!
 
 ![Lab 10 - Successfully captured the flag](images/image-22.png)
+
+---
+
+## 🔗 Additional Resources
+
+### Learning Materials
+- **PortSwigger Web Security Academy**: [https://portswigger.net/web-security](https://portswigger.net/web-security)
+- **OWASP SQL Injection Guide**: [https://owasp.org/www-community/attacks/SQL_Injection](https://owasp.org/www-community/attacks/SQL_Injection)
+- **SQL Injection Cheat Sheet**: [https://portswigger.net/web-security/sql-injection/cheat-sheet](https://portswigger.net/web-security/sql-injection/cheat-sheet)
+
+### Practice Platforms
+- **PortSwigger Web Security Academy** - Free online labs
+- **HackTheBox** - Real-world penetration testing practice
+- **TryHackMe** - Guided cybersecurity learning paths
+- **PentesterLab** - Web penetration testing exercises
+
+## 🛡️ Defensive Measures
+
+To protect against SQL injection attacks, developers should:
+
+1. **Use Parameterized Queries** (Prepared Statements)
+2. **Implement Input Validation** and sanitization
+3. **Apply the Principle of Least Privilege** for database accounts
+4. **Use Web Application Firewalls (WAF)**
+5. **Keep databases and frameworks up-to-date**
+6. **Implement proper error handling** (avoid revealing database structure)
+7. **Use ORM frameworks** with built-in protections
+
+## 🤝 Contributing
+
+Found an error or want to add more labs? Contributions are welcome!
+
+1. Fork this repository
+2. Create a feature branch (`git checkout -b feature/new-lab`)
+3. Commit your changes (`git commit -m 'Add Lab 11 solution'`)
+4. Push to the branch (`git push origin feature/new-lab`)
+5. Open a Pull Request
+
+## 📝 Credits
+
+- **Labs Source**: Based on [PortSwigger Web Security Academy](https://portswigger.net)
+- **Institution**: ESI SBA (École Supérieure d'Informatique - Sidi Bel Abbès)
+- **Purpose**: Educational material for web security courses
+
+## 📧 Contact
+
+If you have questions or suggestions, feel free to:
+- Open an issue on this repository
+- Contribute via pull requests
+- Use this as a learning resource for your own cybersecurity journey
+
+## ⭐ Support
+
+If this repository helped you learn SQL injection techniques, consider giving it a star! ⭐
+
+---
+
+**Last Updated**: February 2026  
+**License**: Educational Use Only
 
 ---
 
